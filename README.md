@@ -1,0 +1,1 @@
+This project implements a machine learning pipeline to predict CO (carbon monoxide) levels from the UCI Air Quality dataset. The project compares multiple regression models to identify the best approach for air quality prediction.
